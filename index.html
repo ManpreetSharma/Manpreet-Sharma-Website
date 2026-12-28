@@ -1549,105 +1549,130 @@
     }
 
 
+
 /* =====================================================
-   COMPACT SPACING — REFINED LAYOUT
+   EXTRA COMPACT SPACING
    ===================================================== */
 
 /* Hero */
 .hero {
-  min-height: 75vh;
+  min-height: 62vh;
 }
 
-/* Overall section spacing */
+/* All sections */
 section {
-  padding: 65px 0;
+  padding: 35px 0;
 }
 
 /* Section headings */
+.section-label {
+  margin-bottom: 6px;
+}
+
 .section-title {
-  margin-bottom: 30px;
+  margin-bottom: 22px;
 }
 
 /* Experience */
 .experience {
-  margin-bottom: 35px;
+  margin-bottom: 24px;
 }
 
 .experience-header {
-  margin-bottom: 12px;
+  margin-bottom: 8px;
 }
 
 .experience li {
-  margin-bottom: 7px;
+  margin-bottom: 5px;
 }
 
-/* Cards */
+/* Stats */
 .stat {
-  padding: 22px;
+  padding: 17px 20px;
+}
+
+/* Skills */
+.skills-grid {
+  gap: 12px;
 }
 
 .skill-card {
-  padding: 24px;
+  padding: 19px;
+}
+
+.skill-card h3 {
+  margin-bottom: 10px;
+}
+
+/* Education */
+.education-grid {
+  gap: 14px;
 }
 
 .education-card {
-  padding: 24px;
+  padding: 19px;
 }
 
-/* Photo gallery */
+.institution {
+  margin: 5px 0;
+}
+
+/* Photos */
 .photo-gallery {
-  margin-top: 24px;
+  margin-top: 16px;
+  gap: 12px;
+}
+
+/* Interests */
+.interests {
+  gap: 10px;
+}
+
+.interest {
+  padding: 9px 14px;
 }
 
 /* Contact */
 .contact {
-  padding: 75px 20px;
+  padding: 45px 20px;
 }
 
 .contact p {
-  margin-bottom: 28px;
+  margin-bottom: 20px;
 }
 
-/* Mobile refinements */
+/* Mobile */
 @media (max-width: 750px) {
   .hero {
-    min-height: 70vh;
-    padding: 45px 0;
+    min-height: 60vh;
+    padding: 30px 0;
   }
 
   section {
-    padding: 50px 0;
+    padding: 30px 0;
   }
 
   .section-title {
-    margin-bottom: 25px;
-  }
-
-  .experience {
-    margin-bottom: 30px;
+    margin-bottom: 18px;
   }
 
   .contact {
-    padding: 60px 20px;
+    padding: 40px 18px;
   }
 }
 
 /* Small mobile */
 @media (max-width: 500px) {
-  .container {
-    width: 90%;
-  }
-
   .hero {
-    min-height: 65vh;
+    min-height: 55vh;
   }
 
   section {
-    padding: 42px 0;
+    padding: 25px 0;
   }
 
   .contact {
-    padding: 50px 18px;
+    padding: 35px 16px;
   }
 }
 
