@@ -12,12 +12,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>
-    Manpreet Sharma | Senior Data Scientist | AI, ML & GenAI
+    Manpreet Sharma | Engineering Manager – AI/ML | GenAI & Machine Learning
   </title>
 
   <meta
     name="description"
-    content="Manpreet Sharma is a Senior Data Scientist with 8 years of experience building production-grade AI, Machine Learning and Generative AI systems, specializing in LLMs, RAG, multimodal AI, NLP, computer vision and intelligent automation."
+    content="Manpreet Sharma is an Engineering Manager – AI/ML with 8 years of experience building production-grade AI, Machine Learning and Generative AI systems, specializing in LLMs, RAG, multimodal AI, NLP, computer vision and intelligent automation."
   >
 
   <meta name="author" content="Manpreet Sharma">
@@ -41,12 +41,12 @@
 
   <meta
     property="og:title"
-    content="Manpreet Sharma | Senior Data Scientist"
+    content="Manpreet Sharma | Engineering Manager – AI/ML"
   >
 
   <meta
     property="og:description"
-    content="Senior Data Scientist building intelligent systems with AI, ML & GenAI."
+    content="Engineering Manager – AI/ML building intelligent systems with AI, ML & GenAI."
   >
 
   <meta
@@ -69,12 +69,12 @@
 
   <meta
     name="twitter:title"
-    content="Manpreet Sharma | Senior Data Scientist"
+    content="Manpreet Sharma | Engineering Manager – AI/ML"
   >
 
   <meta
     name="twitter:description"
-    content="Senior Data Scientist building intelligent systems with AI, ML & GenAI."
+    content="Engineering Manager – AI/ML building intelligent systems with AI, ML & GenAI."
   >
 
 
@@ -89,15 +89,15 @@
     "@id": "https://www.manpreetsharma.com/#profile",
     "url": "https://www.manpreetsharma.com/",
     "name": "Manpreet Sharma",
-    "description": "Professional website of Manpreet Sharma, Senior Data Scientist specializing in Artificial Intelligence, Machine Learning and Generative AI.",
+    "description": "Professional website of Manpreet Sharma, Engineering Manager – AI/ML specializing in Artificial Intelligence, Machine Learning and Generative AI.",
     "mainEntity": {
       "@type": "Person",
       "@id": "https://www.manpreetsharma.com/#manpreet-sharma",
       "name": "Manpreet Sharma",
       "givenName": "Manpreet",
       "familyName": "Sharma",
-      "jobTitle": "Senior Data Scientist",
-      "description": "Senior Data Scientist with 8 years of experience designing and deploying production-grade AI/ML and GenAI systems.",
+      "jobTitle": "Engineering Manager – AI/ML",
+      "description": "Engineering Manager – AI/ML with 8 years of experience designing and deploying production-grade AI/ML and GenAI systems.",
       "url": "https://www.manpreetsharma.com/",
       "sameAs": [
         "https://www.linkedin.com/in/manpreetsharma1/",
@@ -122,8 +122,8 @@
     "@id": "https://www.manpreetsharma.com/#website",
     "url": "https://www.manpreetsharma.com/",
     "name": "Manpreet Sharma",
-    "alternateName": "Manpreet Sharma - Senior Data Scientist",
-    "description": "Official personal website of Manpreet Sharma, Senior Data Scientist.",
+    "alternateName": "Manpreet Sharma - Engineering Manager AI/ML",
+    "description": "Official personal website of Manpreet Sharma, Engineering Manager AI/ML.",
     "publisher": {
       "@id": "https://www.manpreetsharma.com/#manpreet-sharma"
     }
@@ -1263,7 +1263,97 @@
        TABLET / MOBILE
        ===================================================== */
 
+
+
+    /* =====================================================
+       PHOTO GALLERY
+       Add your images under assets/photos/ and update the
+       image src values in the gallery markup below.
+       ===================================================== */
+
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 34px;
+    }
+
+    .photo-card {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: rgba(255,255,255,0.035);
+      cursor: zoom-in;
+      padding: 0;
+    }
+
+    .photo-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+    }
+
+    .photo-card:hover img { transform: scale(1.045); }
+
+    .photo-empty {
+      margin-top: 30px;
+      padding: 34px 24px;
+      text-align: center;
+      color: var(--muted);
+      border: 1px dashed rgba(255,255,255,0.2);
+      border-radius: 18px;
+      background: rgba(255,255,255,0.025);
+    }
+
+    .photo-empty strong {
+      display: block;
+      color: var(--text);
+      font-size: 16px;
+      margin-bottom: 7px;
+    }
+
+    .photo-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      background: rgba(0,0,0,0.92);
+    }
+
+    .photo-lightbox.active { display: flex; }
+
+    .photo-lightbox img {
+      max-width: min(1100px, 94vw);
+      max-height: 88vh;
+      object-fit: contain;
+      border-radius: 12px;
+    }
+
+    .photo-lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 50%;
+      color: white;
+      background: rgba(255,255,255,0.08);
+      font-size: 26px;
+      cursor: pointer;
+    }
+
+
     @media (max-width: 750px) {
+
+      .photo-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 
       .nav-links {
         display: none;
@@ -1493,6 +1583,8 @@
 
         <a href="#education">Education</a>
 
+        <a href="#photos">Photos</a>
+
         <a href="#contact">Contact</a>
 
       </div>
@@ -1522,6 +1614,8 @@
       <a href="#skills">Skills</a>
 
       <a href="#education">Education</a>
+
+      <a href="#photos">Photos</a>
 
       <a href="#contact">Contact</a>
 
@@ -1555,7 +1649,7 @@
 
             <span class="status-dot"></span>
 
-            Senior Data Scientist · AI / ML
+            Engineering Manager · AI / ML
 
           </div>
 
@@ -1584,7 +1678,7 @@
 
           <p class="hero-description">
 
-            Senior Data Scientist with 8 years of experience designing
+            Engineering Manager – AI/ML with 8 years of experience designing
             and deploying production-grade AI/ML and GenAI systems.
             My work spans LLMs, RAG, multimodal AI, NLP, computer
             vision, audio intelligence, document intelligence and
@@ -2081,6 +2175,59 @@
     </section>
 
 
+
+
+    <!-- ===================================================
+         PHOTOS
+         Upload images to assets/photos/ and update the src
+         paths below. Supported formats: JPG, PNG, WebP.
+         =================================================== -->
+
+    <section id="photos" aria-labelledby="photos-title">
+
+      <div class="container">
+
+        <div class="section-label">Gallery</div>
+
+        <h2 class="section-title" id="photos-title">Photos</h2>
+
+        <p class="photo-intro" style="color: var(--muted); max-width: 650px;">
+          A few moments beyond work. More photos coming soon.
+        </p>
+
+        <div class="photo-gallery" id="photoGallery">
+          <button class="photo-card" type="button" aria-label="Open photo 1">
+            <img src="assets/photos/photo-1.jpg" alt="Manpreet Sharma – photo 1" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" aria-label="Open photo 2">
+            <img src="assets/photos/photo-2.jpg" alt="Manpreet Sharma – photo 2" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" aria-label="Open photo 3">
+            <img src="assets/photos/photo-3.jpg" alt="Manpreet Sharma – photo 3" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" aria-label="Open photo 4">
+            <img src="assets/photos/photo-4.jpg" alt="Manpreet Sharma – photo 4" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" aria-label="Open photo 5">
+            <img src="assets/photos/photo-5.jpg" alt="Manpreet Sharma – photo 5" loading="lazy">
+          </button>
+          <button class="photo-card" type="button" aria-label="Open photo 6">
+            <img src="assets/photos/photo-6.jpg" alt="Manpreet Sharma – photo 6" loading="lazy">
+          </button>
+        </div>
+
+        <div class="photo-empty" id="photoEmpty">
+          <strong>Your photo gallery is ready.</strong>
+          Upload your images to <code>assets/photos/</code> using the names
+          <code>photo-1.jpg</code> through <code>photo-6.jpg</code>.
+          The photos will appear here automatically.
+        </div>
+
+      </div>
+
+    </section>
+
+
     <!-- ===================================================
          INTERESTS
          =================================================== -->
@@ -2360,6 +2507,14 @@
   </main>
 
 
+
+
+  <div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="photo-lightbox-close" id="photoLightboxClose" type="button" aria-label="Close photo">×</button>
+    <img id="photoLightboxImage" src="" alt="Enlarged gallery photo">
+  </div>
+
+
   <!-- =====================================================
        FOOTER
        ===================================================== -->
@@ -2368,7 +2523,7 @@
 
     <div class="container">
 
-      © 2026 Manpreet Sharma · Senior Data Scientist · AI / ML / GenAI
+      © 2026 Manpreet Sharma · Engineering Manager – AI/ML · AI / ML / GenAI
 
     </div>
 
@@ -2430,6 +2585,55 @@
         );
 
       });
+
+
+    // Hide gallery slots for images that have not been uploaded yet.
+    const photoCards = Array.from(document.querySelectorAll(".photo-card"));
+    const photoEmpty = document.getElementById("photoEmpty");
+    let loadedPhotos = 0;
+
+    photoCards.forEach(function (card) {
+      const photo = card.querySelector("img");
+      photo.addEventListener("load", function () {
+        loadedPhotos += 1;
+        photoEmpty.style.display = "none";
+      });
+      photo.addEventListener("error", function () {
+        card.style.display = "none";
+      });
+    });
+
+    const photoLightbox = document.getElementById("photoLightbox");
+    const photoLightboxImage = document.getElementById("photoLightboxImage");
+    const photoLightboxClose = document.getElementById("photoLightboxClose");
+
+    photoCards.forEach(function (card) {
+      card.addEventListener("click", function () {
+        const photo = card.querySelector("img");
+        if (!photo.complete || !photo.naturalWidth) return;
+        photoLightboxImage.src = photo.src;
+        photoLightboxImage.alt = photo.alt;
+        photoLightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+        photoLightboxClose.focus();
+      });
+    });
+
+    function closePhotoLightbox() {
+      photoLightbox.classList.remove("active");
+      photoLightboxImage.src = "";
+      document.body.style.overflow = "";
+    }
+
+    photoLightboxClose.addEventListener("click", closePhotoLightbox);
+    photoLightbox.addEventListener("click", function (event) {
+      if (event.target === photoLightbox) closePhotoLightbox();
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && photoLightbox.classList.contains("active")) {
+        closePhotoLightbox();
+      }
+    });
 
   </script>
 
